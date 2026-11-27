@@ -10,6 +10,7 @@ import { ScrollProgress } from "@/components/site/ScrollEffects";
 import { profilePhotoUrl } from "@/components/site/ProfilePhoto";
 import { CursorGlow } from "@/components/site/CursorGlow";
 import { ScrollMotion, ScrollRail } from "@/components/site/MotionKit";
+import { TahaAIChat } from "@/components/site/TahaAIChat";
 
 // Below-the-fold sections are split into separate chunks so the first screen loads faster.
 const Services = lazy(() => import("@/components/site/Services").then((m) => ({ default: m.Services })));
@@ -54,6 +55,7 @@ function Index() {
       <ScrollRail />
       <CursorGlow />
       <FloatingUI />
+      <TahaAIChat />
       <Nav />
       <main className="relative">
         <Hero />
